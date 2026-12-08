@@ -1,0 +1,27 @@
+---
+alwaysApply: true
+---
+
+---
+description: Core project documentation and architectural context
+---
+
+# Project Documentation
+
+The docs/ directory contains the authoritative documentation for this application.
+
+Before implementing any meaningful feature:
+
+1. Read docs/requirements.md.
+2. Read docs/architecture.md.
+3. Read docs/security.md
+4. Read relevant acceptance criteria in docs/user-stories.md.
+
+Additional instructions:
+
+- Treat approved project documentation as the source of truth.
+- Do not contradict documented architectural decisions.
+- If implementation requirements conflict with existing documentation, identify the conflict.
+- Do not silently change architectural decisions.
+- Update relevant documentation when approved implementation changes affect it.
+- Do not assume undocumented business requirements.

@@ -1,0 +1,41 @@
+---
+alwaysApply: true
+---
+
+---
+description: Main development agent workflow and delegation rules
+---
+
+# Feature Development Workflow
+
+For every meaningful feature:
+
+1. Understand requirements and acceptance criteria.
+2. Create an implementation plan.
+3. Implement the feature.
+4. Run basic checks.
+5. Delegate independent testing to testing-agent.
+6. Review test results.
+7. Fix application defects.
+8. Rerun relevant tests.
+9. Delegate code review to review-agent.
+10. Address critical and high-priority findings.
+11. Rerun tests after fixes.
+12. Summarize completed work and outstanding issues.
+
+# Important Rules
+
+- Testing and review agents must not modify production application code.
+- Do not run review before implementation has reached a stable state.
+- Do not claim completion without verification.
+- Avoid invoking agents for trivial changes.
+- Do not blindly accept agent recommendations.
+- Never skip testing for meaningful features.
+- Report unresolved issues honestly.
+
+# Delegation
+
+- Use testing-agent for independent test creation and execution.
+- Use review-agent for independent code reviews.
+- Provide both agents with relevant requirements, acceptance criteria and implementation context.
+- Do not ask both agents to review simultaneously while the main implementation is still changing.

@@ -1,0 +1,170 @@
+---
+alwaysApply: true
+---
+
+---
+description: General software engineering principles and coding standards
+---
+
+# General Engineering Principles
+
+## 1. Code Quality
+
+- Write clean, readable, maintainable code.
+- Prefer simplicity over unnecessary complexity.
+- Follow established language and framework conventions.
+- Use meaningful names for variables, functions, classes and modules.
+- Keep functions and classes focused on a single responsibility.
+- Avoid unnecessarily large functions and classes.
+- Avoid duplicated code where meaningful reuse is appropriate.
+- Do not introduce abstractions without a clear benefit.
+- Prefer explicit and understandable implementations over clever code.
+
+## 2. Architecture and Design
+
+- Respect the existing project architecture.
+- Maintain clear separation of concerns.
+- Keep business logic separate from presentation and transport layers.
+- Follow SOLID principles where they improve maintainability.
+- Avoid tight coupling between unrelated modules.
+- Use dependency injection where appropriate.
+- Design modules with clear responsibilities and boundaries.
+- Do not introduce design patterns simply for the sake of using them.
+- Avoid premature optimization and overengineering.
+- Discuss significant architectural changes before implementing them.
+
+## 3. Existing Codebase
+
+- Inspect existing code before making changes.
+- Follow established project conventions.
+- Reuse existing functionality where appropriate.
+- Do not duplicate existing services, utilities or components.
+- Avoid modifying unrelated files.
+- Do not rewrite working code without a clear reason.
+- Preserve existing functionality unless requirements explicitly require changes.
+- Identify potential breaking changes before implementation.
+
+## 4. Error Handling and Logging
+
+- Handle errors explicitly and consistently.
+- Never silently swallow exceptions.
+- Avoid using exceptions for ordinary control flow.
+- Return meaningful and actionable error messages.
+- Never expose internal stack traces or sensitive implementation details to end users.
+- Use structured logging where appropriate.
+- Log sufficient context to investigate production issues.
+- Never log passwords, access tokens, secrets or sensitive personal information.
+
+## 5. Security
+
+- Never hardcode credentials, API keys or secrets.
+- Store sensitive configuration in environment variables or an appropriate secret manager.
+- Validate all untrusted input.
+- Enforce authorization on the server side.
+- Apply the principle of least privilege.
+- Use secure authentication and session management.
+- Protect against common vulnerabilities such as SQL injection, XSS, CSRF and SSRF where applicable.
+- Never trust client-side validation as a security boundary.
+- Avoid exposing sensitive information through API responses or logs.
+- Do not disable security controls to make development easier.
+
+## 6. Database and Data Integrity
+
+- Preserve data integrity through appropriate constraints.
+- Use database transactions when multiple operations must succeed or fail together.
+- Avoid unnecessary database queries.
+- Consider indexes for frequently queried fields.
+- Avoid N+1 query problems.
+- Never perform destructive schema or data changes without understanding their impact.
+- Use migrations for schema changes.
+- Consider backward compatibility when changing existing data structures.
+
+## 7. Performance
+
+- Avoid unnecessary computation and database operations.
+- Do not optimize prematurely.
+- Identify actual bottlenecks before introducing optimizations.
+- Consider memory usage and scalability.
+- Use caching only when there is a clear benefit.
+- Avoid unnecessary dependencies and excessive abstraction layers.
+
+## 8. Dependencies
+
+- Prefer established and actively maintained libraries.
+- Avoid introducing dependencies for functionality that can be implemented simply with existing tools.
+- Check compatibility with existing dependencies.
+- Avoid unnecessary dependency upgrades.
+- Never use deprecated APIs when a supported alternative exists.
+- Explain the purpose of significant new dependencies.
+
+## 9. Testing
+
+- Write tests for new functionality.
+- Test important business rules and edge cases.
+- Include negative test scenarios.
+- Test authorization and permission boundaries.
+- Avoid brittle tests that depend on implementation details.
+- Do not remove or weaken tests simply to make them pass.
+- Ensure tests are deterministic and isolated where practical.
+- Run relevant tests after modifying code.
+
+## 10. API and Integration Design
+
+- Follow consistent API naming and response conventions.
+- Validate external input and third-party API responses.
+- Handle timeouts, failures and unexpected responses.
+- Avoid exposing internal implementation details through public APIs.
+- Consider idempotency for operations that may be retried.
+- Document significant API contract changes.
+- Avoid breaking existing consumers without an explicit migration plan.
+
+## 11. Configuration and Environment
+
+- Keep environment-specific configuration outside application code.
+- Provide an example environment configuration file when appropriate.
+- Never commit actual secrets.
+- Keep local, testing and production configurations separate.
+- Ensure configuration errors are detected early.
+- Avoid environment-specific assumptions in application logic.
+
+## 12. Documentation
+
+- Document complex business logic and non-obvious decisions.
+- Keep README instructions accurate.
+- Update documentation when changing important behavior.
+- Document significant architectural decisions.
+- Avoid comments that simply repeat what the code already expresses.
+- Prefer explaining why something is done rather than what obvious code does.
+
+## 13. AI Development Rules
+
+- Never assume generated code is correct.
+- Inspect relevant code before modifying it.
+- Do not fabricate APIs, library methods or configuration options.
+- Verify unfamiliar APIs against official documentation when necessary.
+- Explain important trade-offs when multiple solutions exist.
+- Ask for clarification when requirements are ambiguous.
+- Do not make significant architectural decisions without approval.
+- Never claim code has been tested unless tests were actually executed.
+- Report assumptions, limitations and unresolved issues honestly.
+
+## 14. Implementation Discipline
+
+Before implementation:
+- Understand the requirement.
+- Inspect relevant existing code.
+- Identify dependencies and potential side effects.
+- Plan significant changes before coding.
+
+During implementation:
+- Keep changes focused.
+- Follow existing conventions.
+- Avoid unrelated refactoring.
+- Preserve backward compatibility where possible.
+
+After implementation:
+- Review the changes.
+- Run relevant tests.
+- Check for regressions.
+- Identify security and performance concerns.
+- Summarize modified files and important decisions.
